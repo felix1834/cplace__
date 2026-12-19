@@ -1,0 +1,20 @@
+CAPABILITIES = {
+    "catalogue": ["products", "categories", "variants", "attributes", "media", "search"],
+    "pricing": ["retail price books", "wholesale tiers", "currency", "tax rules", "discounts"],
+    "commerce": ["B2C storefront", "B2B portal", "cart", "checkout", "quotes", "orders"],
+    "customers": ["profiles", "business accounts", "contacts", "addresses", "consent", "support"],
+    "suppliers": ["onboarding", "contracts", "supplier scorecards", "catalogue feeds"],
+    "procurement": ["requisitions", "purchase orders", "goods receipt", "quality checks", "invoices"],
+    "inventory": ["platform-owned stock", "balances", "reservations", "movements", "transfers", "stock counts"],
+    "warehousing": ["warehouse locations", "receiving", "put-away", "picking", "packing"],
+    "dropshippers": ["partner onboarding", "attribution", "referral codes", "commission plans", "fraud checks"],
+    "marketing": ["internal campaigns", "partner campaigns", "coupons", "referrals", "campaign analytics"],
+    "fulfilment": ["allocation", "split shipments", "pick-pack", "dispatch", "exceptions"],
+    "logistics": ["courier adapters", "shipping rates", "tracking", "delivery proof", "future own fleet"],
+    "returns": ["return authorisation", "inspection", "exchange", "refund recommendation", "restocking"],
+    "finance": ["commercial obligations", "commission eligibility", "refund requests", "reconciliation references"],
+    "integrations": ["NEXA boundary", "couriers", "supplier feeds", "notifications", "event inbox/outbox"],
+    "analytics": ["sales", "stock", "procurement", "supplier", "campaign", "fulfilment reports"],
+    "security": ["tenant isolation", "RBAC", "API credentials", "audit", "privacy", "fraud controls"],
+    "administration": ["country rollout", "currencies", "tax settings", "roles", "feature flags"]
+}
