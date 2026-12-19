@@ -1,0 +1,17 @@
+ p {
+     background-color: grey;
+     font-color: white;
+     font-size: 30px
+ }
+
+ body {
+     background-color: brown;
+     font-color: blue;
+     font-size: 20px
+ }
+
+ h {
+     background-color: black;
+     font-color: white;
+     font: size 40px;
+ }
